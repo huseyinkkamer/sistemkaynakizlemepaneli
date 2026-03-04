@@ -1,0 +1,17 @@
+{
+  "name": "sistem-kaynak-izleme",
+  "version": "1.0.0",
+  "description": "Sistem kaynak izleme ve analiz uygulaması",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "keywords": ["system-monitor", "dashboard", "resource-monitoring"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
